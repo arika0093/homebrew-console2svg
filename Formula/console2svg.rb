@@ -1,30 +1,30 @@
 class Console2svg < Formula
   desc "Convert terminal output to SVG images"
   homepage "https://github.com/arika0093/console2svg"
-  version "0.10.1"
+  version "0.10.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arika0093/console2svg/releases/download/v0.10.1/console2svg-osx-arm64.tar.gz"
-      sha256 "914c14ed6add31e28e0231d8d56f8caac2396e36b37f98ead6438c2410f7712e"
+      url "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-osx-arm64.tar.gz"
+      sha256 "b41d64907b5058d4eaf290e88a04b8affd0d7f5257d07ff4c600271b80929fc9"
     end
 
     on_intel do
-      url "https://github.com/arika0093/console2svg/releases/download/v0.10.1/console2svg-osx-x64.tar.gz"
-      sha256 "6df65344e9e18e6b3e02415f128964178966f9c5d421e35bb07c33ed1e8ab3df"
+      url "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-osx-x64.tar.gz"
+      sha256 "518ea6a4e5e92159d216bcca83dc61346456b45fcc5310b9ff2abe313bb9e1df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arika0093/console2svg/releases/download/v0.10.1/console2svg-linux-arm64.tar.gz"
-      sha256 "cb8a8c2fb3ee6dc8486ccd9be7a7c674620bcbccc16785b612ce8555ea2d45fe"
+      url "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-linux-arm64.tar.gz"
+      sha256 "c2d88f070a8e4fee4618e0ef5c9b84f3a25ae2018bcb10826bb12e019a9054d8"
     end
 
     on_intel do
-      url "https://github.com/arika0093/console2svg/releases/download/v0.10.1/console2svg-linux-x64.tar.gz"
-      sha256 "4977d023216457979e538b60c2e50eda4372eb6a6743d76db422506486849a24"
+      url "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-linux-x64.tar.gz"
+      sha256 "e134db8b06367b7c7c278b57f9f2354bbc52e6a505dca8c2a317914c368c151f"
     end
   end
 
